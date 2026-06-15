@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+
+    <style>
+        .carta{
+            font: normal 20pt Arial;
+            background: blue;
+            color: white;
+            width: 100px;
+            height: 100px;
+            margin-top: 20px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Jogo da Memória</h1>
+    <div class="carta" id="c1">?</div>
+    <div class="carta" id="c2">?</div>
+    <div class="carta" id="c3">?</div>
+    <div class="carta" id="c4">?</div>
+
+    <script>
+        var carta = document.getElementById('c1')
+        var carta2 = document.getElementById('c2')
+        var carta3 = document.getElementById('c3')
+        var carta4 = document.getElementById('c4')
+
+        carta.addEventListener('click', clicar)
+        carta2.addEventListener('click', clicar2)
+        carta3.addEventListener('click', clicar3)
+        carta4.addEventListener('click', clicar4)
+
+        function clicar() {
+            carta.innerText = '*'
+            //carta2.innerText = '?'
+        }
+
+        function clicar2() {
+            carta2.innerText = '*'
+            //carta3.innerText = '?'
+        }
+
+        function clicar3() {
+            carta3.innerText = '**'
+            //carta4.innerText = '?'
+        }
+
+        function clicar4() {
+            carta4.innerText = '**'
+            //carta.innerText = '?'
+        }
+    </script>
+</body>
+</html>
